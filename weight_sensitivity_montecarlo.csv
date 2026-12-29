@@ -1,0 +1,13 @@
+skenario,dataset,P_rank1,P_last,mean_rank
+flat_disc0.7,EEGMAT,0.48129,0.0,1.51871
+flat_disc0.7,SAM40,0.51864,0.08443,1.56579
+flat_disc0.7,Mendeley,7e-05,0.91557,2.9155
+centered_disc0.7,EEGMAT,0.95568,0.0,1.04432
+centered_disc0.7,SAM40,0.04432,0.06298,2.01866
+centered_disc0.7,Mendeley,0.0,0.93702,2.93702
+flat_discU,EEGMAT,0.46566,0.0,1.53434
+flat_discU,SAM40,0.51864,0.1021,1.58346
+flat_discU,Mendeley,0.0157,0.8979,2.8822
+centered_discU,EEGMAT,0.95143,0.0,1.04857
+centered_discU,SAM40,0.04432,0.12661,2.08229
+centered_discU,Mendeley,0.00425,0.87339,2.86914
